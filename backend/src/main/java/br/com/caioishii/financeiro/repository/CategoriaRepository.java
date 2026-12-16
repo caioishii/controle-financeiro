@@ -13,4 +13,6 @@ public interface CategoriaRepository extends JpaRepository<Categoria, Long> {
 
     // Busca pelo id só entre as categorias do usuário, assim ninguém acessa a de outro
     Optional<Categoria> findByIdAndUsuario(Long id, Usuario usuario);
+
+    boolean existsByUsuarioAndNomeIgnoreCase(Usuario usuario, String nome);
 }
