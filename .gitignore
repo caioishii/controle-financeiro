@@ -9,3 +9,9 @@ backend/.mvn/wrapper/maven-wrapper.jar
 .idea/
 *.iml
 .vscode/
+
+# Front-end e testes E2E
+node_modules/
+frontend/dist/
+e2e/test-results/
+e2e/playwright-report/

@@ -1,0 +1,298 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #1f2933;
+  background: #f4f5f7;
+}
+
+h1 {
+  font-size: 1.6rem;
+  margin: 0 0 1rem;
+}
+
+h2 {
+  font-size: 1.1rem;
+  margin: 1.5rem 0 0.75rem;
+}
+
+/* Cabeçalho com o menu */
+.topo {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  background: #1f3a5f;
+  color: #fff;
+}
+
+.topo nav {
+  display: flex;
+  gap: 1rem;
+  flex: 1;
+}
+
+.topo a {
+  color: #c9d6e8;
+  text-decoration: none;
+}
+
+.topo a.active {
+  color: #fff;
+  font-weight: 600;
+}
+
+.topo .link {
+  color: #c9d6e8;
+}
+
+.marca {
+  font-weight: 700;
+}
+
+.conteudo {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+/* Formulários */
+label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #c3c9d1;
+  border-radius: 4px;
+  font: inherit;
+  background: #fff;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  background: #1f3a5f;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2c5282;
+}
+
+button.secundario {
+  background: #e2e6eb;
+  color: #1f2933;
+}
+
+button.link {
+  background: none;
+  color: #2c5282;
+  padding: 0 0.25rem;
+}
+
+button.link:hover {
+  text-decoration: underline;
+}
+
+button.perigo {
+  color: #b42318;
+}
+
+.caixa-entrada {
+  max-width: 360px;
+  margin: 4rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.caixa-entrada input {
+  margin-bottom: 1rem;
+}
+
+.caixa-entrada button {
+  width: 100%;
+}
+
+.cartao {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.formulario {
+  margin-bottom: 1.5rem;
+}
+
+.formulario h2 {
+  margin-top: 0;
+}
+
+.campos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+.campos .largo {
+  grid-column: 1 / -1;
+}
+
+.botoes {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+/* Label, campo e botão na mesma linha */
+.linha {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.linha label {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.linha input {
+  width: auto;
+}
+
+.erro {
+  color: #b42318;
+}
+
+.vazio {
+  color: #616e7c;
+}
+
+/* Tabela de lançamentos */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #e4e7eb;
+}
+
+th {
+  font-size: 0.85rem;
+  color: #616e7c;
+}
+
+.numero {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.acoes {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.receita {
+  color: #1e7a46;
+}
+
+.despesa {
+  color: #b42318;
+}
+
+/* Lista de categorias */
+.lista-simples {
+  list-style: none;
+  padding: 0;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.lista-simples li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid #e4e7eb;
+}
+
+/* Resumo */
+.totais {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.totais span {
+  display: block;
+  color: #616e7c;
+  font-size: 0.9rem;
+}
+
+.totais strong {
+  font-size: 1.4rem;
+}
+
+.barras {
+  list-style: none;
+  padding: 0;
+}
+
+.barras li {
+  display: grid;
+  grid-template-columns: 140px 1fr 120px;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.barra-fundo {
+  background: #e4e7eb;
+  border-radius: 4px;
+  height: 14px;
+}
+
+.barra {
+  display: block;
+  height: 100%;
+  background: #c2410c;
+  border-radius: 4px;
+}
+
+/* Telas pequenas: um campo por linha */
+@media (max-width: 640px) {
+  .campos,
+  .totais {
+    grid-template-columns: 1fr;
+  }
+
+  .topo {
+    flex-wrap: wrap;
+  }
+
+  .barras li {
+    grid-template-columns: 90px 1fr 90px;
+  }
+}
