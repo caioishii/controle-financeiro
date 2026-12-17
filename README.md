@@ -56,6 +56,14 @@ npm run dev
 
 5. Abra http://localhost:5173.
 
+## Proteção contra senhas no Git
+
+O repositório tem um script em `.githooks/pre-commit` que roda antes de cada commit. Ele cancela o commit se encontrar um arquivo `.env` ou algum texto com cara de senha ou chave de API. Para ativar depois de clonar:
+
+```
+git config core.hooksPath .githooks
+```
+
 ## Testes
 
 Testes do backend (precisam do banco no ar e das variáveis do `.env`):
